@@ -1,0 +1,7 @@
+{
+  "name": "RabbitaskApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
